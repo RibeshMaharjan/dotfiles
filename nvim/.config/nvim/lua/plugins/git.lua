@@ -78,14 +78,6 @@ return {
 
           set("n", "<leader>gb", gs.blame, "Show git blame")
           set("n", "<leader>gbi", gs.toggle_current_line_blame, "Toggle git blame inline")
-
-          -- Diff against index (default)
-          set("n", "<leader>gd", gs.diffthis, "Diff against index")
-
-          -- Diff against the last commit (HEAD)
-          set("n", "<leader>gD", function()
-            gs.diffthis("~")
-          end, "Show diff against the last commit")
         end,
       })
     end,

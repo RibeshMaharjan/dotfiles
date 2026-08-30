@@ -82,7 +82,6 @@ return {
 				"yamlfmt",
 				"stylua",
 				"eslint_d",
-				"eslint_d",
 			},
 		},
 	},
