@@ -1,6 +1,10 @@
 # Config
 alias fishali='nvim ~/dotfiles/fish/.config/fish/conf.d/aliases.fish'
 
+# Codex
+alias codex-personal='env CODEX_HOME="$HOME/.codex-personal" codex'
+alias codex-personal-login='env CODEX_HOME="$HOME/.codex-personal" codex login'
+
 # Navigation
 alias personal='cd ~/Projects/Personal'
 alias codniv='cd ~/Projects/Work/Codniv'
@@ -22,8 +26,8 @@ alias psbe='cd ~/Projects/Work/Codniv/hrm-superadmin/codniv-hrm-superadmin-be'
 alias psfe='cd ~/Projects/Work/Codniv/hrm-superadmin/codniv-hrm-superadmin-fe'
 
 # PHMIS
-alias phbe='cd ~/Projects/Work/Codniv/phmis/phmis-be'
-alias phfe='cd ~/Projects/Work/Codniv/phmis/phmis-fe'
+alias phbe='cd ~/Projects/Work/Codniv/phmis-be'
+alias phfe='cd ~/Projects/Work/Codniv/phmis-fe'
 
 # Git
 alias gs='git status'
@@ -33,6 +37,10 @@ alias gt='git log --since="midnight" --author="$(git config user.name)" --onelin
 # Docker Postgres
 alias pg12='pgcli -h localhost -p 5433 -U asura'
 alias pg16='pgcli -h localhost -p 5432 -U asura'
+
+# Docker Mysql
+alias mysql9root='docker exec -it mysql9 mysql -u root -p'
+alias mysql9='mysql -h 127.0.0.1 -u dev_user -p'
 
 # Secrets
 alias advo-pass='copy-secret advotect-prod-pass'
