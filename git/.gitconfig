@@ -1,0 +1,13 @@
+[core]
+	editor = nvim
+[alias]
+	today = !git log --since=\"midnight\" --author=\"$(git config user.name)\" --oneline
+[user]
+	email = ribubaucha@gmail.com
+	name = Asura Mhzan
+[safe]
+	directory = *
+[init]
+  defaultBranch = main
+[includeIf "gitdir:/home/asura/Projects/Work/Codniv/"]
+  path = ~/.gitconfig-codniv
