@@ -7,3 +7,4 @@ fish/.config/fish/fish_variables
 # Nvim
 lazy-lock.json
 .nvimlog
+.env
