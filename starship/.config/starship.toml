@@ -1,0 +1,55 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+# Warning: This config does not include keys that have an unset value
+
+# $all is shorthand for $username$hostname$localip$shlvl$singularity$kubernetes$nats$directory$vcsh$fossil_branch$fossil_metrics$git_branch$git_commit$git_state$git_metrics$git_status$hg_branch$hg_state$pijul_channel$docker_context$package$bun$c$cmake$cobol$cpp$daml$dart$deno$dotnet$elixir$elm$erlang$fennel$fortran$gleam$golang$gradle$haskell$haxe$helm$java$julia$kotlin$lua$maven$mojo$nim$nodejs$ocaml$odin$opa$perl$php$pulumi$purescript$python$quarto$raku$rlang$red$ruby$rust$scala$solidity$swift$terraform$typst$vlang$vagrant$xmake$zig$buf$guix_shell$nix_shell$conda$pixi$meson$spack$memory_usage$aws$gcloud$openstack$azure$scaleway$direnv$env_var$mise$crystal$custom$sudo$cmd_duration$line_break$jobs$battery$time$status$container$netns$os$shell$character
+format = "[╭─](bold green) $os$username$hostname$localip$shlvl$singularity$kubernetes$nats$directory$vcsh$fossil_branch$fossil_metrics$git_branch$git_commit$git_state$git_metrics$git_status$hg_branch$hg_state$pijul_channel$fill$docker_context$package$bun$c$cmake$cobol$cpp$daml$dart$deno$dotnet$elixir$elm$erlang$fennel$fortran$gleam$golang$gradle$haskell$haxe$helm$java$julia$kotlin$lua$maven$mojo$nim$nodejs$ocaml$odin$opa$perl$php$pulumi$purescript$python$quarto$raku$rlang$red$ruby$rust$scala$solidity$swift$terraform$typst$vlang$vagrant$xmake$zig$buf$guix_shell$nix_shell$conda$pixi$meson$spack$memory_usage$aws$gcloud$openstack$azure$scaleway$direnv$env_var$mise$crystal$custom$sudo$cmd_duration$line_break$jobs$battery$time$status$container$netns$shell[╰─](bold green)$character"
+
+[os]
+disabled = false
+# format = "[$symbol$name ]($style)"   # 󰣇 Arch Linux
+style = "bold cyan"
+
+[os.symbols]
+Arch = "󰣇 "
+
+[username]
+show_always = true
+style_user = "bold yellow"
+# format = "[$user]($style)"
+
+[directory]
+style = "cyan"
+truncation_length = 3
+truncate_to_repo = true
+read_only = " ro"
+
+# highlight the repo root, e.g. ~/work/[api]/src
+repo_root_style = "bold red"
+
+# [character]
+# success_symbol = "[➜](bold green)"
+# error_symbol = "[➜](bold red)"
+
+[git_branch]
+format = '[git:\(](bold blue)[$branch](bold red)[\)](bold blue) '
+
+[git_status]
+style = "bold yellow"
+# format = '([$all_status$ahead_behind]($style) )'
+# conflicted = "✗"
+# modified = "✗"
+# staged = "✗"
+# untracked = "✗"
+# deleted = "✗"
+# renamed = "✗"
+# stashed = ""
+# ahead = ""
+# behind = ""
+# diverged = ""
+
+# [fill]
+# symbol = " "
+
