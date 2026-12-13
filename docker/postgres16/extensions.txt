@@ -1,0 +1,8 @@
+# one apt package per line; comments and blank lines are ignored
+postgresql-16-pgvector
+# postgresql-16-postgis-3
+postgresql-16-cron
+# postgresql-16-partman
+postgresql-16-pgaudit
+# postgresql-16-hypopg
+# postgresql-16-repack

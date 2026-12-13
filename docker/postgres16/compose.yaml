@@ -1,6 +1,10 @@
 services:
   postgres:
-    image: postgres:16
+    build:
+      context: .
+      args:
+        BASE_IMAGE: ${PG_BASE_IMAGE:-postgres:16-bookworm}
+    image: pg16-ext:latest
     container_name: pg16
     restart: unless-stopped
     environment:
@@ -11,6 +15,15 @@ services:
       - "5432:5432"
     volumes:
       - postgres16_data:/var/lib/postgresql/data
+    command:
+      - postgres
+      - -c
+      - shared_preload_libraries=${PG_PRELOAD_LIBS:-pg_stat_statements,pg_cron}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 volumes:
   postgres16_data:
     name: postgres16_data
