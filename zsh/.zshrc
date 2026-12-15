@@ -105,6 +105,7 @@ setopt hist_find_no_dups
 setopt hist_reduce_blanks
 setopt no_beep
 setopt inc_append_history
+setopt extended_glob
 
 # Hisotry
 HISTFILE=~/.zsh_history
@@ -199,6 +200,9 @@ alias ll='eza --long --all --git --color=always --group-directories-first --icon
 alias tree="eza --tree --icons"
 alias sn='shutdown now'
 alias lg='lazygit'
+alias advop='cat ~/.secrets/advotech-prod-pass | wl-copy'
+alias labp='cat ~/.secrets/gitlab-codniv-prod | wl-copy'
+alias hubp='cat ~/.secrets/github-server-token | wl-copy'
 
 # Fastfetch
 if (command -v fastfetch &>/dev/null) && [[ -o interactive ]]; then
