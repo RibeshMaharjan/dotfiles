@@ -1,3 +1,6 @@
+[custom]
+  work-dir = /home/asura/Projects/Work
+
 [core]
 	editor = nvim
 [alias]
@@ -9,5 +12,5 @@
 	directory = *
 [init]
   defaultBranch = main
-[includeIf "gitdir:/home/asura/Projects/Work/Codniv/"]
-  path = ~/.gitconfig-codniv
+[includeIf "gitdir:work-dir"]
+  path = ~/.gitconfig-work
